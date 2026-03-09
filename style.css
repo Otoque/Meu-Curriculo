@@ -1,0 +1,27 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    }
+.div1 p {
+    margin: 0px;
+}
+.div2 p {
+    margin: 0px;
+}
+.body { 
+    width: 40%;
+    margin: 0 auto;
+    background-color: #E38A64;
+}
+.personalDate p {
+    margin: 0;
+}   
+.estrutura {
+    margin-top: 2%;
+    background-color: white;
+    width: 100%;
+    padding:0 10%;
+    padding-top: 1px;
+    border-radius: 5%;
+}
